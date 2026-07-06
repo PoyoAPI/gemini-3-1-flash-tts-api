@@ -9,7 +9,7 @@ Focused server-side examples for building expressive text-to-speech workflows wi
 
 Gemini 3.1 Flash TTS is useful for expressive narration, multi-speaker dialogue drafts, audio tags, product voiceovers, and creator-tool speech generation.
 
-[Model Page](https://poyo.ai/models/gemini-3-1-flash-tts) | [Docs](https://docs.poyo.ai/api-manual/music-series/gemini-3-1-flash-tts) | [Get API Key](https://poyo.ai/dashboard/api-key) | [Pricing](https://poyo.ai/pricing) | [Main Examples](https://github.com/PoyoAPI/poyo-examples)
+[Try on PoYo](https://poyo.ai/models/gemini-3-1-flash-tts) | [Get API Key](https://poyo.ai/dashboard/api-key) | [Docs](https://docs.poyo.ai/api-manual/music-series/gemini-3-1-flash-tts) | [Pricing](https://poyo.ai/pricing) | [Main Examples](https://github.com/PoyoAPI/poyo-examples)
 
 ## What This Repo Covers
 
